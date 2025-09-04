@@ -1,0 +1,9 @@
+*.idsig
+.DS_Store
+*.iml
+.idea/
+out/
+CameraSoundOverlay.apk
+CameraSoundOverlay_unsigned.apk
+*.zip
+CameraSoundDisabler/
